@@ -1,3 +1,7 @@
+
+<div align='center'>
+<img src="banner.jpg" alt="Alt text" width="400">
+</div>
 <h1 align='center'>
   Hi! I'm Emmanuel!
 </h1>
@@ -22,11 +26,21 @@
 
 
 
-## Areas of Interest 
-- 🔬 **P&D:** Inovation and experimental technologies.
-- 📊 **Data & Artificial Intelligence:** Data analysis, machine learning, and intelligent automation.
-- 🏢 **BIM:** Scan-to-BIM and 3D segmentation.
-- ☁️ **Infrastructure & Cloud Computing:** Cloud ETL architecture and scalable environments.
-- ⚙️ **DevOps & Automation:** CI/CD pipelines, containerization, and infrastructure automation.
+## Programming Languages
+![Python](https://img.shields.io/badge/Python-478061?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-478061?style=for-the-badge&logo=sql5&logoColor=white)
+![Html](https://img.shields.io/badge/HTML-478061?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-478061?style=for-the-badge&logo=css&logoColor=fff)
+![Javascript](https://img.shields.io/badge/JavaScript-478061?style=for-the-badge&logo=javascript&logoColor=white)
 
 
+## Tools
+![Django](https://img.shields.io/badge/Django-478061?style=for-the-badge&logo=django&logoColor=white)
+![Git](https://img.shields.io/badge/Git-478061?style=for-the-badge&logo=git&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-478061?style=for-the-badge&logo=Arduino&logoColor=white)
+![Postgres](https://img.shields.io/badge/postgres-478061?style=for-the-badge&logo=postgresql&logoColor=white)
+</br>
+![Visual Studio Code](https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-478061?style=for-the-badge&logo=vsc&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-478061?style=for-the-badge&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-478061?style=for-the-badge&logo=figma&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-478061?style=for-the-badge&logo=notion&logoColor=white)
