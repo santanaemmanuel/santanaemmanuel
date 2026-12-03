@@ -1,33 +1,26 @@
 
 <div align='center'>
-<img src="banner.jpg" alt="Alt text" width="400">
+<img src="banner.jpg" alt="CoolBanner" width="400">
 </div>
 <h1 align='center'>
-  Hi! I'm Emmanuel!
+  I'm Emmanuel!
 </h1>
 
 
 
 <p align='center'>
-  As a hobby, I like solving problems that no one has ever asked before. 🙃
+  If I'm not here, then i might be somewhere far from civilization 🏔️
 </p>
 
-<div align='center'>
-📫 Let's connect:
-
-[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0077B5?style=for-the-badge&logo=LinkedIn-white&logoColor=white)](https://www.linkedin.com/in/emmanuel-dantas//)
-
-</div>
-
-- 🔭 I’m currently working on Accenture and studing on [CESAR School](https://github.com/Abduzidos)
-- 🌱 I’m currently learning `TypeScript`, `JavaScript` and `Node.js` for data visuals 📊
-- 👯 I’m looking to collaborate on `academic projects` and `research projects`
-- 🌲 If i'm not here them i might in some random mountain or forest far from civilization.
+## About me
+- 🔭 I’m currently working at [Accenture](https://github.com/customer-stories/accenture) and studying at [CESAR School](https://github.com/Abduzidos)
+- ✏️ Now learning `TypeScript`, `JavaScript` and `Node.js` for data visualization 📊
+- ☀️ Usually working on innovation and experimental construction technologies.
 
 
 
 ## Programming Languages
-![Python](https://img.shields.io/badge/Python-478061?style=for-the-badge&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776ab?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-478061?style=for-the-badge&logo=sql5&logoColor=white)
 ![Html](https://img.shields.io/badge/HTML-478061?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-478061?style=for-the-badge&logo=css&logoColor=fff)
@@ -35,12 +28,32 @@
 
 
 ## Tools
-![Django](https://img.shields.io/badge/Django-478061?style=for-the-badge&logo=django&logoColor=white)
-![Git](https://img.shields.io/badge/Git-478061?style=for-the-badge&logo=git&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-478061?style=for-the-badge&logo=Arduino&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-478061?style=for-the-badge&logo=postgresql&logoColor=white)
-</br>
-![Visual Studio Code](https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-478061?style=for-the-badge&logo=vsc&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-478061?style=for-the-badge&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-478061?style=for-the-badge&logo=figma&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-478061?style=for-the-badge&logo=notion&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C.svg?style=for-the-badge&logo=apachespark&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4.svg?style=for-the-badge&logo=claude&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811.svg?style=for-the-badge&logo=powerbi&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-009688.svg?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20.svg?style=for-the-badge&logo=django&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D.svg?style=for-the-badge&logo=arduino&logoColor=white)
+![Revit](https://img.shields.io/badge/Revit-0696D7.svg?style=for-the-badge&logo=autodeskrevit&logoColor=white)</br>
+
+![Visual Studio Code](https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-007ACC?style=for-the-badge&logo=vsc&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032.svg?style=for-the-badge&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-000000.svg?style=for-the-badge&logo=notion&logoColor=white)
+
+
+
+<h2 align='center'>
+Find me at:</br>
+</h2>
+
+<div align='center'>
+
+
+[![Gmail](https://img.shields.io/badge/Gmail-478061?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emmanuel.rdantas@gmail.com)
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0077B5?style=for-the-badge&logo=LinkedIn-white&logoColor=white)](https://www.linkedin.com/in/emmanuel-dantas//)
+
+
+</div>
