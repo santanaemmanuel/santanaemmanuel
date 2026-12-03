@@ -51,8 +51,9 @@ Find me at:</br>
 
 <div align='center'>
 
-
+<!--
 [![Gmail](https://img.shields.io/badge/Gmail-478061?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emmanuel.rdantas@gmail.com)
+-->
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0077B5?style=for-the-badge&logo=LinkedIn-white&logoColor=white)](https://www.linkedin.com/in/emmanuel-dantas//)
 
 
